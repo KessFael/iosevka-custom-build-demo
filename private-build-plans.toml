@@ -1,34 +1,202 @@
-# Put your custom build plans here
-
-[buildPlans.IosevkaCustomSample]
-family = "Iosevka Custom Sample"
+[buildPlans.IosevkaCustom]
+family = "Iosevka Custom"
 spacing = "normal"
 serifs = "sans"
 noCvSs = true
 exportGlyphNames = false
+noLigation = true
 
-[buildPlans.IosevkaCustomSample.weights.Regular]
-shape = 400
-menu = 400
-css = 400
+[buildPlans.IosevkaCustom.variants.design]
+one = "base-long-top-serif"
+two = "curly-neck-serifed"
+three = "flat-top-serifless"
+four = "semi-open-non-crossing-serifless"
+five = "upright-arched-serifless"
+six = "straight-bar"
+seven = "straight-serifed"
+eight = "two-circles"
+nine = "straight-bar"
+zero = "tall-slashed"
+capital-a = "straight-serifless"
+capital-b = "standard-serifless"
+capital-c = "serifless"
+capital-d = "standard-serifless"
+capital-e = "serifless"
+capital-f = "serifless"
+capital-g = "flat-bottom-serifless-hooked"
+capital-h = "serifless"
+capital-i = "serifed"
+capital-j = "serifed"
+capital-k = "straight-serifless"
+capital-l = "serifless"
+capital-m = "hanging-serifless"
+capital-n = "standard-serifless"
+capital-p = "closed-serifless"
+capital-q = "curly-tailed"
+capital-r = "straight-serifless"
+capital-s = "serifless"
+capital-t = "serifless"
+capital-u = "toothless-rounded-serifless"
+capital-v = "straight-serifless"
+capital-w = "straight-serifless"
+capital-x = "straight-serifless"
+capital-y = "straight-serifless"
+capital-z = "straight-serifed"
+a = "double-storey-serifless"
+b = "toothed-serifless"
+c = "serifless"
+d = "toothed-serifless"
+e = "flat-crossbar"
+f = "serifless"
+g = "single-storey-serifless"
+h = "straight-serifless"
+i = "serifed"
+j = "serifed"
+k = "straight-serifless"
+l = "serifed"
+m = "serifless"
+n = "straight-serifless"
+p = "eared-serifless"
+q = "straight-serifless"
+r = "serifless"
+s = "serifless"
+t = "bent-hook"
+u = "toothed-serifless"
+v = "straight-serifless"
+w = "straight-serifless"
+x = "straight-serifless"
+y = "straight-serifless"
+z = "straight-serifed"
+capital-eszet = "corner-serifless"
+long-s = "bent-hook-serifless"
+eszet = "sulzbacher-serifless"
+lower-eth = "straight-bar"
+capital-thorn = "serifless"
+lower-thorn = "serifless"
+lower-alpha = "barred-serifed"
+lower-beta = "standard"
+capital-gamma = "serifless"
+lower-gamma = "casual"
+capital-delta = "straight"
+lower-delta = "rounded"
+lower-zeta = "curly-tail"
+lower-eta = "serifless"
+lower-theta = "capsule"
+lower-iota = "serifed-flat-tailed"
+lower-kappa = "straight-top-right-serifed"
+capital-lambda = "straight-serifless"
+lower-lambda = "straight"
+lower-mu = "toothed-serifless"
+lower-nu = "casual"
+lower-xi = "flat-top"
+lower-pi = "tailed"
+lower-final-sigma = "curly-tail"
+lower-tau = "flat-tailed"
+lower-upsilon = "casual-serifless"
+lower-phi = "straight"
+lower-chi = "semi-chancery-straight-above-baseline-serifless"
+lower-psi = "serifless"
+partial-derivative = "curly-bar"
+cyrl-a = "double-storey-serifed"
+cyrl-ve = "standard-serifless"
+cyrl-capital-zhe = "symmetric-touching"
+cyrl-zhe = "symmetric-touching"
+cyrl-capital-ze = "serifless"
+cyrl-ze = "serifless"
+cyrl-capital-ka = "symmetric-connected-serifless"
+cyrl-ka = "symmetric-connected-serifless"
+cyrl-el = "straight"
+cyrl-em = "flat-bottom-serifless"
+cyrl-capital-en = "serifless"
+cyrl-en = "serifless"
+cyrl-capital-er = "closed-motion-serifed"
+cyrl-er = "eared-motion-serifed"
+cyrl-capital-u = "straight-motion-serifed"
+cyrl-u = "straight-motion-serifed"
+cyrl-ef = "split-serifless"
+cyrl-che = "standard"
+cyrl-yeri = "corner"
+cyrl-yery = "corner"
+cyrl-capital-e = "serifless"
+cyrl-e = "serifless"
+cyrl-capital-ya = "straight-serifless"
+cyrl-ya = "straight-serifless"
+tittle = "round"
+diacritic-dot = "round"
+punctuation-dot = "round"
+braille-dot = "round"
+ellipsis-density = "normal"
+tilde = "low"
+asterisk = "penta-high"
+underscore = "above-baseline"
+caret = "medium"
+ascii-grave = "straight"
+ascii-single-quote = "straight"
+paren = "normal"
+brace = "straight"
+guillemet = "straight"
+number-sign = "upright"
+ampersand = "closed"
+at = "fourfold"
+dollar = "through"
+cent = "through"
+percent = "rings-continuous-slash"
+bar = "natural-slope"
+question = "smooth"
+pilcrow = "high"
+micro-sign = "toothed-bottom-right-serifed"
+decorative-angle-brackets = "middle"
+lig-ltgteq = "flat"
+lig-neq = "slightly-slanted"
+lig-equal-chain = "without-notch"
+lig-hyphen-chain = "without-notch"
+lig-plus-chain = "without-notch"
+lig-double-arrow-bar = "without-notch"
+lig-single-arrow-bar = "without-notch"
 
-[buildPlans.IosevkaCustomSample.weights.Bold]
-shape = 700
-menu = 700
-css = 700
+[buildPlans.IosevkaCustom.widths.Normal]
+shape = 500
+menu = 5
+css = "normal"
 
-[buildPlans.IosevkaCustomSample.slopes.Upright]
+[buildPlans.IosevkaCustom.widths.Extended]
+shape = 600
+menu = 7
+css = "expanded"
+
+[buildPlans.IosevkaCustom.widths.Condensed]
+shape = 416
+menu = 3
+css = "condensed"
+
+[buildPlans.IosevkaCustom.widths.SemiCondensed]
+shape = 456
+menu = 4
+css = "semi-condensed"
+
+[buildPlans.IosevkaCustom.widths.SemiExtended]
+shape = 548
+menu = 6
+css = "semi-expanded"
+
+[buildPlans.IosevkaCustom.widths.ExtraExtended]
+shape = 658
+menu = 8
+css = "extra-expanded"
+
+[buildPlans.IosevkaCustom.widths.UltraExtended]
+shape = 720
+menu = 9
+css = "ultra-expanded"
+
+[buildPlans.IosevkaCustom.slopes.Upright]
 angle = 0
 shape = "upright"
 menu = "upright"
 css = "normal"
 
-[buildPlans.IosevkaCustomSample.slopes.Italic]
+[buildPlans.IosevkaCustom.slopes.Italic]
 angle = 9.4
 shape = "italic"
 menu = "italic"
 css = "italic"
-
-# To enable TTC building, uncomment the following section and write your collect plans
-# [collectPlans.IosevkaCustomSample]
-# from = ["IosevkaCustomSample"]
